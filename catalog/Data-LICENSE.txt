@@ -1,0 +1,7 @@
+© OpenStreetMap contributors. https://www.openstreetmap.org/copyright
+The derived database Moscow.json is provided under ODbL 1.0.
+https://opendatacommons.org/licenses/odbl/1-0/
+The complete usable derived database is Moscow.json alongside this notice.
+Extracts: https://download.openstreetmap.fr/extracts/russia/central_federal_district/
+(moscow.osm.pbf and moscow_oblast.osm.pbf). SHA-256 values are in Moscow.json.
+Coverage is partial. Route metadata only; no timetable or live positions.
